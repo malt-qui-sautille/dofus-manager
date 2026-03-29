@@ -112,14 +112,12 @@ SW_SHOWDEFAULT = 10
 # ============================================================
 
 APP_NAME = "Dofus Retro Manager"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 APP_AUTHOR = "DofusManager"
 
 # --- Mises a jour (GitHub Releases) ---
-# Renseigne "proprietaire/nom-du-repo" apres publication sur GitHub (ex. "monuser/dofus-manager").
-# Laisser vide pour desactiver la verification (dev / exe sans repo).
-# Surcharge possible : variable d'environnement DOFUS_MANAGER_GITHUB_REPO
-UPDATE_GITHUB_REPO = ""
+# Repo public des releases (exe). Surcharge : DOFUS_MANAGER_GITHUB_REPO
+UPDATE_GITHUB_REPO = "malt-qui-sautille/dofus-manager"
 # Sous-chaine pour choisir l'asset a telecharger (nom du fichier sur la release). Ex. "DofusManager" ou ".zip"
 UPDATE_ASSET_NAME_CONTAINS = "DofusManager"
 UPDATE_CHECK_ON_START = True

@@ -4,7 +4,7 @@
 ; Mettre a jour MyAppVersion comme dans src/utils/constants.py (APP_VERSION)
 
 #define MyAppName "Dofus Retro Manager"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "DofusManager"
 #define MyAppExeName "DofusManager.exe"
 [Setup]
