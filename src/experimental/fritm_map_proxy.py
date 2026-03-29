@@ -161,7 +161,7 @@ class FritmMapProxy:
                                     time.sleep(1.5)
                                 continue
                     print(
-                        "[Fritm] Processus introuvable. Lance: python scripts/list_dofus_processes.py\n"
+                        "[Fritm] Processus Dofus introuvable. Lance le jeu puis reessaie (mode attach).\n"
                         "        pour voir le nom exact, puis --process NOM"
                     )
             except Exception as e:

@@ -45,11 +45,7 @@ class AppConfig:
     window_x: int = -1  # -1 = centré
     window_y: int = -1
 
-    # Expérimental - Détection carte via MITM
-    use_mitm_map: bool = False
-    mitm_port: int = 5555
-
-    # Détection Frida (fritm) - intercepte le trafic Dofus au niveau socket
+    # Détection Frida (fritm) — optionnel ; pip install fritm frida
     use_fritm_map: bool = False
     fritm_port: int = 5555
     dofus_path: str = ""  # Chemin Dofus.exe pour mode spawn
@@ -72,8 +68,6 @@ class AppConfig:
             'window_height': self.window_height,
             'window_x': self.window_x,
             'window_y': self.window_y,
-            'use_mitm_map': self.use_mitm_map,
-            'mitm_port': self.mitm_port,
             'use_fritm_map': self.use_fritm_map,
             'fritm_port': self.fritm_port,
             'dofus_path': self.dofus_path,
@@ -103,8 +97,6 @@ class AppConfig:
             window_height=data.get('window_height', 700),
             window_x=data.get('window_x', -1),
             window_y=data.get('window_y', -1),
-            use_mitm_map=data.get('use_mitm_map', False),
-            mitm_port=data.get('mitm_port', 5555),
             use_fritm_map=data.get('use_fritm_map', False),
             fritm_port=data.get('fritm_port', 5555),
             dofus_path=data.get('dofus_path', ''),

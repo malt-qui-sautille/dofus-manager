@@ -13,9 +13,6 @@ pynput>=1.7.6
 # Screenshot capture
 Pillow>=10.0.0
 
-# MITM TLS (certificats)
-cryptography>=41.0.0
-
 # OCR for map coordinates detection
 pytesseract>=0.3.10
 opencv-python>=4.8.0

@@ -1,7 +1,6 @@
 """
-Module expérimental - Détection de carte via MITM
-Isolé du reste de l'application, à utiliser avec précaution.
+Module experimental — detection carte optionnelle via Frida (fritm).
 
-- mitm_map_proxy: proxy HTTP CONNECT (ne fonctionne pas car Dofus n'utilise pas le proxy)
-- fritm_map_proxy: proxy Frida (intercepte au niveau socket, fonctionnel)
+- protocol_parser: parse paquets serveur (GDM / coords)
+- fritm_map_proxy: proxy Frida (pip install fritm frida), active si use_fritm_map dans config
 """

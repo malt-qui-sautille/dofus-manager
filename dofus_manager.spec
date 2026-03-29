@@ -92,8 +92,6 @@ a = Analysis(
         "numpy",
         "mss",
         "mss.windows",
-        # crypto (pour TLS MITM)
-        "cryptography",
         # Pillow
         "PIL",
         "PIL.Image",
