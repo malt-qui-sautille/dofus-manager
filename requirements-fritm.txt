@@ -1,0 +1,6 @@
+# Dépendances optionnelles pour la détection de carte via Frida (MITM)
+# Installe avec: pip install -r requirements-fritm.txt
+# Nécessite Frida pour hooker Dofus Retro et intercepter les paquets GDM.
+
+fritm>=0.4.1
+frida>=15.0.0

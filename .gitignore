@@ -1,0 +1,57 @@
+# =============================================================================
+# Dofus Manager — uniquement ce qui ne doit PAS etre sur GitHub
+# Le code source (src/, main_compact.py, images/, etc.) reste suivi normalement.
+# =============================================================================
+
+# --- Secrets / certificats (ne jamais commiter) ---
+src/experimental/mitm_cert.pem
+src/experimental/mitm_key.pem
+.env
+*.local
+
+# --- Depot Git imbrique (ancien clone / doublon, pas le projet principal) ---
+dofus-manager/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+dofus_manager/
+
+# --- PyInstaller / build local ---
+build/
+dist/
+*.spec.bak
+
+# --- Installateur : binaire genere (le dossier releases/ + .gitkeep peuvent etre suivis) ---
+releases/*.exe
+
+# --- IDE / outils ---
+.cursor/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs et debug local ---
+*.log
+debug*.log
+debug_captures/

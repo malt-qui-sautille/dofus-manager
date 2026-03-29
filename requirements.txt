@@ -1,0 +1,32 @@
+# Dofus Retro Window Manager - Dependencies
+# Python 3.10+ required
+
+# GUI Framework
+PyQt6>=6.6.0
+
+# Windows API
+pywin32>=306
+
+# Global input hooks
+pynput>=1.7.6
+
+# Screenshot capture
+Pillow>=10.0.0
+
+# MITM TLS (certificats)
+cryptography>=41.0.0
+
+# OCR for map coordinates detection
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+mss>=9.0.0
+numpy>=1.24.0
+
+# Build tools (optional, for compilation)
+pyinstaller>=6.3.0
+
+# Détection carte via Frida (optionnel) - décommenter pour MITM Dofus Retro
+# pip install fritm frida
+# fritm>=0.4.1
+# frida>=15.0.0
+
